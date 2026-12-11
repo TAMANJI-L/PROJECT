@@ -1,2 +1,3 @@
-# team collaboration
-collaborate with me for this CA
+# Team collaboration
+A team collaboration for the CA
+
